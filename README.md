@@ -13,9 +13,6 @@ UC Berkeley Bear Planner is a lightweight front-end prototype for planning acros
 - Limits technical course stacking based on student preference.
 - Surfaces registration insights, requirement progress, and support recommendations.
 
-## Open locally
-
-Open `/Users/anyalachwani/Documents/Codex/2026-04-21-hello-can-you-make-me-somethign/index.html` in a browser.
 
 ## Future upgrades
 
